@@ -100,9 +100,9 @@
 		.nav-avatar {
 			width: 36px;
 			height: 36px;
-			border-radius: 10px;
+			border-radius: 50%;
 			overflow: hidden;
-			border: 1px solid var(--border);
+			border: 2px solid var(--accent);
 			background: linear-gradient(135deg, var(--accent), var(--purple));
 			display: flex;
 			align-items: center;
@@ -309,7 +309,7 @@
 			content: "";
 			position: absolute;
 			inset: -4px;
-			border-radius: 24px;
+			border-radius: 50%;
 			background: linear-gradient(135deg, var(--accent), var(--purple));
 			opacity: 0.5;
 			filter: blur(20px);
@@ -319,9 +319,9 @@
 		.hero-avatar {
 			width: 180px;
 			height: 180px;
-			border-radius: 24px;
+			border-radius: 50%;
 			overflow: hidden;
-			border: 2px solid rgba(249, 115, 22, 0.3);
+			border: 3px solid var(--accent);
 			background: linear-gradient(135deg, var(--accent), var(--purple));
 			display: flex;
 			align-items: center;
@@ -1247,9 +1247,7 @@
 						</div>
 						<span class="status-badge done">Certificado disponible</span>
 					</div>
-					<object class="cert-preview" data="certificados/Certificado-Hacking.pdf" type="application/pdf" aria-label="Vista previa del certificado de hacking en PDF">
-						<p style="padding:1.5rem;text-align:center;color:#333">Tu navegador no puede mostrar el certificado embebido. <a href="certificados/Certificado-Hacking.pdf" target="_blank" rel="noopener noreferrer">Abrir certificado</a>.</p>
-					</object>
+					<iframe class="cert-preview" loading="lazy" title="PDF" src="https://docs.google.com/viewer?url=https://josemanuelluque.github.io/certificados/Certificado-Hacking.pdf&embedded=true"></iframe>
 					<div class="cert-footer">
 						<span>Completado · Formación</span>
 						<div class="cert-actions">
@@ -1272,9 +1270,7 @@
 						</div>
 						<span class="status-badge done">Certificado disponible</span>
 					</div>
-					<object class="cert-preview" data="certificados/Certificado-IA.pdf" type="application/pdf" aria-label="Vista previa del certificado de IA en PDF">
-						<p style="padding:1.5rem;text-align:center;color:#333">Tu navegador no puede mostrar el certificado embebido. <a href="certificados/Certificado-IA.pdf" target="_blank" rel="noopener noreferrer">Abrir certificado</a>.</p>
-					</object>
+					<iframe class="cert-preview" loading="lazy" title="PDF" src="https://docs.google.com/viewer?url=https://josemanuelluque.github.io/certificados/Certificado-IA.pdf&embedded=true"></iframe>
 					<div class="cert-footer">
 						<span>Completado · Formación</span>
 						<div class="cert-actions">
@@ -1297,9 +1293,7 @@
 						</div>
 						<span class="status-badge done">Certificado disponible</span>
 					</div>
-					<object class="cert-preview" data="certificados/Certificado-IA2.pdf" type="application/pdf" aria-label="Vista previa del certificado actualizado de IA en PDF">
-						<p style="padding:1.5rem;text-align:center;color:#333">Tu navegador no puede mostrar el certificado embebido. <a href="certificados/Certificado-IA2.pdf" target="_blank" rel="noopener noreferrer">Abrir certificado</a>.</p>
-					</object>
+					<iframe class="cert-preview" loading="lazy" title="PDF" src="https://docs.google.com/viewer?url=https://josemanuelluque.github.io/certificados/Certificado-IA2.pdf&embedded=true"></iframe>
 					<div class="cert-footer">
 						<span>Completado · Actualizado</span>
 						<div class="cert-actions">
@@ -1333,9 +1327,7 @@
 					<h2 class="section-title">CV en PDF</h2>
 				</div>
 				<div class="card">
-					<object id="cv-pdf-viewer" class="pdf-viewer" data="documentos/CV.pdf" type="application/pdf" aria-label="Visor de currículum en PDF">
-						<p style="padding:2rem;text-align:center;color:#333">Tu navegador no puede mostrar el PDF embebido. <a id="cv-fallback-link" href="documentos/CV.pdf">Abrir / descargar CV</a>.</p>
-					</object>
+					<iframe id="cv-pdf-viewer" class="pdf-viewer" loading="lazy" title="PDF" src="https://docs.google.com/viewer?url=https://josemanuelluque.github.io/documentos/CV.pdf&embedded=true"></iframe>
 					<div class="cv-actions">
 						<a class="btn btn-ghost" href="documentos/CV.pdf" target="_blank" rel="noopener noreferrer">Ver en pestaña</a>
 						<a class="btn btn-primary" href="documentos/CV.pdf" download>Descargar PDF</a>
